@@ -29,7 +29,7 @@ import java.util.List;
 
     @Override
     public String getUsername() {
-        return "";
+        return name;
     }
 
     @Override
